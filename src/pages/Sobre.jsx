@@ -1,12 +1,13 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { EASE, aoRolar } from '../components/animacoes.js';
 import { whatsapp } from '../config.js';
 import './styles/sobre.css';
 
-const fotoSobre = '/fotos/sobre.jpg'; // public/fotos/sobre.jpg — retrato vertical
+const fotoSobre = '/fotos/sobre.jpg';
+const DOCTORALIA = 'https://www.doctoralia.com.br/perfil/raquel-meirelles-g-c-guimaraes-2#profile-reviews';
 
 const AREAS = ['Ginecologia', 'Reprodução Humana', 'Cirurgia Ginecológica'];
 
@@ -26,7 +27,6 @@ export default function Sobre() {
 
   return (
     <section className="sobre" id="sobre" ref={ref}>
-      {/* ---------- apresentação ---------- */}
       <div className="container sobre-intro">
         <div className="sobre-retrato">
           <motion.span className="sobre-moldura" style={{ y: molduraY }} aria-hidden="true"
@@ -38,10 +38,11 @@ export default function Sobre() {
               className="sobre-arco-img"
               src={fotoSobre}
               alt="Dra. Raquel Meirelles Guimarães"
+              loading="lazy"
+              decoding="async"
               style={{ y: fotoY }}
               onError={(e) => console.error('Foto do Sobre não encontrada em', e.currentTarget.src)}
             />
-            {/* cortina que sobe revelando a foto */}
             <motion.span
               className="sobre-arco-cortina"
               aria-hidden="true"
@@ -93,11 +94,16 @@ export default function Sobre() {
                 <ArrowRight size={16} strokeWidth={2} />
               </span>
             </Link>
+            <a className="btn-link" href={DOCTORALIA} target="_blank" rel="noopener noreferrer">
+              Depoimentos de pacientes
+              <span className="btn-link-icone">
+                <ArrowUpRight size={16} strokeWidth={2} />
+              </span>
+            </a>
           </motion.div>
         </div>
       </div>
 
-      {/* ---------- formação ---------- */}
       <div className="sobre-formacao-faixa">
         <div className="container sobre-formacao">
           <motion.header className="sobre-formacao-head" {...aoRolar(0)}>

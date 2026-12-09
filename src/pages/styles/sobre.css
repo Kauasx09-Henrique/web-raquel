@@ -1,15 +1,10 @@
-/* ===========================================================
-   Sobre (seção da página inicial, #sobre)
-   =========================================================== */
-
 .sobre { width: 100%; background: var(--bg); overflow: hidden; }
 
-/* ------------------------- apresentação ------------------------- */
 .sobre .sobre-intro {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
   align-items: center;
-  gap: clamp(48px, 8vw, 120px);
+  gap: clamp(40px, 6vw, 96px);
   padding-top: clamp(80px, 10vw, 144px);
   padding-bottom: clamp(80px, 10vw, 144px);
 }
@@ -17,12 +12,11 @@
 .sobre-retrato {
   position: relative;
   width: 100%;
-  max-width: 460px;
+  max-width: 440px;
   justify-self: center;
   padding: 0 28px 28px 0;
 }
 
-/* contorno em arco, deslocado atrás da foto */
 .sobre-moldura {
   position: absolute;
   top: 28px;
@@ -62,7 +56,6 @@
   transform-origin: top center;
 }
 
-/* selo flutuante */
 .sobre-selo {
   position: absolute;
   left: -28px;
@@ -91,7 +84,6 @@
 .sobre-selo strong { display: block; font-family: var(--font-display); font-size: 17px; font-weight: 500; line-height: 1.2; color: var(--azul); }
 .sobre-selo small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 
-/* texto */
 .sobre-eyebrow { display: flex; align-items: center; gap: 14px; color: var(--wine); margin-bottom: 26px; }
 .sobre-eyebrow span { display: block; width: 36px; height: 1px; background: var(--wine); }
 
@@ -143,12 +135,18 @@
 }
 
 .sobre-areas li + li::before { content: '✦'; font-size: 9px; color: var(--rose); }
-.sobre-areas li + li { gap: 22px; }
-.sobre-areas li + li::before { margin-right: 0; }
 
-.sobre-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; }
+.sobre-acoes {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 28px;
+}
 
-/* --------------------------- formação --------------------------- */
+.sobre-acoes > * { flex: none; white-space: nowrap; }
+
+.sobre-acoes .btn-link { gap: 10px; font-size: 11.5px; letter-spacing: 0.12em; }
+
 .sobre-formacao-faixa { width: 100%; background: var(--surface); }
 
 .sobre .sobre-formacao {
@@ -177,7 +175,6 @@
   border-bottom: 1px solid rgba(32, 53, 74, 0.14);
 }
 
-/* linha bordô que cresce no hover */
 .sobre-item::after {
   content: '';
   position: absolute;
@@ -229,7 +226,10 @@
   color: var(--wine);
 }
 
-/* ---------------------------- responsivo ---------------------------- */
+@media (max-width: 1180px) {
+  .sobre-acoes { flex-wrap: wrap; gap: 18px 28px; }
+}
+
 @media (max-width: 960px) {
   .sobre .sobre-intro { grid-template-columns: 1fr; }
   .sobre-retrato { max-width: 380px; }
@@ -246,5 +246,6 @@
   .sobre-item { grid-template-columns: 44px minmax(0, 1fr); padding: 24px 0; }
   .sobre-item-num { font-size: 26px; }
   .sobre-item-tipo { grid-column: 2; justify-self: start; margin-top: 6px; }
+  .sobre-acoes > * { white-space: normal; }
   .sobre-acoes .btn { width: 100%; }
 }

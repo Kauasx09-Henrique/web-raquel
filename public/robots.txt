@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /painel
+
+Sitemap: https://www.draraquelmguimaraes.com.br/sitemap.xml

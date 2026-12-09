@@ -9,6 +9,8 @@ export default function Foto({ src, alt = '', posicao, prioridade = false, class
           src={src}
           alt={alt}
           loading={prioridade ? 'eager' : 'lazy'}
+          fetchPriority={prioridade ? 'high' : 'auto'}
+          decoding={prioridade ? 'sync' : 'async'}
           onError={() => setErro(true)}
           style={posicao ? { objectPosition: posicao } : undefined}
         />

@@ -1,9 +1,5 @@
-/* Tudo que muda de clínica para clínica fica aqui. */
+export const WHATSAPP_CLINICA = '5561993726416';
 
-// WhatsApp DA CLÍNICA (não o pessoal): 55 + DDD + número, só dígitos
-export const WHATSAPP_CLINICA = '+5561993726416';
-
-// Cada botão manda uma mensagem com a origem, para a secretaria saber de onde veio
 export function whatsapp() {
   const texto = 'Olá! Gostaria de agendar uma consulta com a Dra. Raquel Guimarães.';
   return 'https://wa.me/' + WHATSAPP_CLINICA + '?text=' + encodeURIComponent(texto);
@@ -20,9 +16,7 @@ export const CLINICA = {
   instagram: 'https://www.instagram.com/draraquelmguimaraes/',
   crm: 'CRM-DF 13774 | RQE 9635 - 19704',
 };
-  
-// Vídeo "Como é a minha consulta": link de incorporação do reel
-// ex.: 'https://www.instagram.com/reel/CODIGO/embed'
+
 export const REEL_CONSULTA = {
   capa: '/fotos/consulta.jpg',
   embed: '',

@@ -1,18 +1,30 @@
 import { motion } from 'framer-motion';
-import { ChevronDown, GraduationCap, HeartHandshake, FlaskConical, Flower2 } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import Foto from '../components/Foto.jsx';
 import { WhatsIcon } from '../components/Icones.jsx';
 import { EASE, aoCarregar, aoRolar } from '../components/animacoes.js';
 import { whatsapp } from '../config.js';
 import './styles/home.css';
 
-const fotoHero = '/fotos/hero-home.jpg'; // public/fotos/ensaio.jpg
+const fotoHero = '/fotos/hero-home.webp';
 
-const DIFERENCIAIS = [
-    { icone: GraduationCap, texto: 'Experiência e atualização constante' },
-    { icone: HeartHandshake, texto: 'Atendimento humanizado' },
-    { icone: FlaskConical, texto: 'Ciência e tecnologia a seu favor' },
-    { icone: Flower2, texto: 'Acompanhamento em todas as fases' },
+const DESTAQUES = [
+    {
+        id: 'reproducao',
+        titulo: 'Fertilidade',
+        texto: 'Planejamento reprodutivo, investigação e tratamento da infertilidade.',
+    },
+    {
+        id: 'climaterio',
+        titulo: 'Climatério e Menopausa',
+        texto: 'Equilíbrio hormonal, bem-estar e qualidade de vida nessa nova fase.',
+    },
+    {
+        id: 'cirurgia',
+        titulo: 'Saúde Ginecológica e Cirurgias',
+        texto: 'Prevenção, diagnóstico e tratamento, com opções cirúrgicas minimamente invasivas.',
+    },
 ];
 
 export default function Home() {
@@ -21,8 +33,8 @@ export default function Home() {
             <section className="hero" id="inicio">
                 <motion.div
                     className="hero-foto"
-                    initial={{ opacity: 0, scale: 1.06 }}
-                    animate={{ opacity: 1, scale: 1 }}
+                    initial={{ scale: 1.06 }}
+                    animate={{ scale: 1 }}
                     transition={{ duration: 1.6, ease: EASE }}
                 >
                     <Foto src={fotoHero} alt="Dra. Raquel Guimarães" posicao="50% 18%" prioridade />
@@ -48,13 +60,10 @@ export default function Home() {
                         <motion.div className="hero-acoes" {...aoCarregar(0.4)}>
                             <a className="btn btn-primary" href={whatsapp('início')} target="_blank" rel="noopener noreferrer">
                                 <WhatsIcon size={17} />
-                                Agendar consulta pelo WhatsApp
+                                Agendar consulta
                             </a>
-                            <a className="btn-link" href="#consulta">
-                                Conheça minha abordagem
-                                <span className="btn-link-icone">
-                                    <ChevronDown size={16} strokeWidth={2} />
-                                </span>
+                            <a className="btn btn-secondary" href="#sobre">
+                                Conheça a Dra. Raquel
                             </a>
                         </motion.div>
                     </div>
@@ -71,13 +80,18 @@ export default function Home() {
                 </motion.div>
             </section>
 
-            <section className="diferenciais" aria-label="Diferenciais">
-                <div className="container diferenciais-grid">
-                    {DIFERENCIAIS.map(({ icone: Icone, texto }, i) => (
-                        <motion.div className="diferencial" key={texto} {...aoRolar(i * 0.06)}>
-                            <Icone size={26} strokeWidth={1.3} />
-                            <span>{texto}</span>
-                        </motion.div>
+            <section className="destaques" aria-label="Áreas de atuação">
+                <div className="container destaques-grid">
+                    {DESTAQUES.map(({ id, titulo, texto }, i) => (
+                        <motion.article className="destaque-card" key={id} {...aoRolar(i * 0.08)}>
+                            <span className="destaque-traco" aria-hidden="true" />
+                            <h2 className="destaque-titulo">{titulo}</h2>
+                            <p className="destaque-texto">{texto}</p>
+                            <Link className="destaque-link" to={`/especialidades/${id}`}>
+                                Saiba mais
+                                <ArrowRight size={15} strokeWidth={2} />
+                            </Link>
+                        </motion.article>
                     ))}
                 </div>
             </section>

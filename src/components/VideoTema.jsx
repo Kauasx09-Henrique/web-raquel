@@ -27,8 +27,7 @@ export default function VideoTema({ src, chamada, autoPlay }) {
 
   let finalUrl = src;
 
-  // CORREÇÃO INFALÍVEL PARA VÍDEOS LOCAIS:
-  // Remove qualquer ponto ou barra inicial e adiciona apenas uma barra '/'
+
   if (isLocalVideo) {
     finalUrl = '/' + finalUrl.replace(/^\.?\/?/, '');
   }
