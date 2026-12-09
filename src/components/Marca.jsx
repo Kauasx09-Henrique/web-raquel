@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom';
 import './styles/marca.css';
 
-const LOGO_HORIZONTAL = '/logo/logo-rmg-horizontal-secundaria-color@2x.png'; // desktop
+const LOGO_HORIZONTAL = '/logo/logo-rmg-horizontal-secundaria-color@2x.webp'; // desktop
 const MONOGRAMA = '/logo/monogram-rmg-color.svg'; // celular
-const LOGO_BRANCA = '/logo/monogram-dra-rmg-color@2x.png'; // fundos escuros (opcional)
+const LOGO_BRANCA = '/logo/monogram-dra-rmg-color@2x.webp'; // fundos escuros (opcional)
 
 
 export default function Marca({ onClick, clara = false }) {

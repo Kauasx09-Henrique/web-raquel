@@ -8,7 +8,7 @@ import './styles/consulta.css';
 // public/consulta.mp4
 const VIDEO = 'videos/consulta.mp4';
 
-const CAPA = '/capas/consulta.png'; // imagem antes do play
+const CAPA = '/capas/consulta.webp'; // imagem antes do play
 
 const EASE = [0.16, 1, 0.3, 1];
 

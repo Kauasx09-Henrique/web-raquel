@@ -14,11 +14,11 @@ const entra = (delay = 0) => ({
 });
 
 const FOTOS = [
-    { src: '/clinica/fachada.png', legenda: 'Fachada' },
-    { src: '/clinica/recepcao.jpg', legenda: 'Recepção' },
-    { src: '/clinica/consultorio.jpg', legenda: 'Consultório' },
-    { src: '/clinica/atendimento.png', legenda: ' sala de atendimento' },
-    { src: '/clinica/detalhe.jpg', legenda: 'Conforto e privacidade' },
+    { src: '/clinica/fachada.webp', legenda: 'Fachada' },
+    { src: '/clinica/recepcao.webp', legenda: 'Recepção' },
+    { src: '/clinica/consultorio.webp', legenda: 'Consultório' },
+    { src: '/clinica/atendimento.webp', legenda: ' sala de atendimento' },
+    { src: '/clinica/detalhe.webp', legenda: 'Conforto e privacidade' },
 ];
 
 const ENDERECO = {

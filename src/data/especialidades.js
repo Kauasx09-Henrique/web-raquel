@@ -18,30 +18,30 @@ const VIDEO_REPRODUCAO_ESTIMULACAO = '/videos/estimulacao.mp4';
 
 // CLIMATÉRIO
 
-const CARD_CLIMATERIO ='/fotos/climaterio.jpg';
+const CARD_CLIMATERIO ='/fotos/climaterio.webp';
 const MINIATURA_CLIMATERIO = 'https://i.pinimg.com/1200x/0b/17/00/0b1700872d018c0a839572868a6c8f44.jpg';
 const VIDEO_REPRODUCAO_MENOPAUSA = '/videos/menopausa.mp4';
 const VIDEO_REPRODUCAO_OBESIDADE = '/videos/obesidade.mp4';
 const VIDEO_REPRODUCAO_CLIMATERIO = '/videos/climaterio.mp4';
 
 // SAÚDE ÍNTIMA
-const  CARD_INTIMA = '/fotos/saude-intima.png';
+const  CARD_INTIMA = '/fotos/saude-intima.webp';
 const MINIATURA_INTIMA = 'https://plus.unsplash.com/premium_photo-1702598850330-7e442c887df7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D';
 const VIDEO_INTIMA = '/videos/saude-intima.mp4';
 
 // CIRURGIA GINECOLÓGICA
 
-const CARD_CIRURGIA = '/fotos/cirurgia-zoom.jpg'; 
-const MINIATURA_CIRURGIA = '/fotos/cirurgia1.jpg'; 
+const CARD_CIRURGIA = '/fotos/cirurgia-zoom.webp'; 
+const MINIATURA_CIRURGIA = '/fotos/cirurgia1.webp'; 
 const VIDEO_CIRURGIA_HISTEROSCOPIA = '/videos/histeroscopia.mp4';  
 const VIDEO_CIRURGIA_LAPAROSCOPIA = '/videos/laparoscopia.mp4';
 const VIDEO_CIRURGIA_CISTO = '/videos/cisto.mp4';
 
 //ULTRASSONOGRAFIA
 
-const CARD_ULTRASSONOGRAFIA = '/fotos/especialidades/cards/card.jpeg';
+const CARD_ULTRASSONOGRAFIA = '/fotos/especialidades/cards/card.webp';
 const VIDEO_ULTRASSONOGRAFIA = '/videos/ultrassonografia.mp4';
-const MINIATURA_ULTRASSONOGRAFIA = '/fotos/especialidades/miniaturas/teste-preta.png';   
+const MINIATURA_ULTRASSONOGRAFIA = '/fotos/especialidades/miniaturas/teste-preta.webp';   
 
 
 
@@ -54,11 +54,11 @@ export const ESPECIALIDADES = [
     texto:
       'A avaliação contraceptiva é individualizada: considera sua idade, histórico de saúde, rotina, desejo reprodutivo e preferências. A partir daí, decidimos juntas qual caminho faz sentido agora — e quando vale rever essa escolha.',
     citacao: 'Mais liberdade para viver o seu tempo.',
-    foto: '/fotos/especialidades/contracepcao.jpg',
+    foto: '/fotos/especialidades/contracepcao.webp',
     miniatura: CARD_CONTRACEPCAO,
     videos: [
-      { titulo: 'DIU e Implanon: como escolher o método', src: VIDEO_DIU_IMPLACON, capa: '/capas/diu-X-implanon.png' },
-      { titulo: 'A sua filha adolescente já escolheu um método contraceptivo?', src: VIDEO_CLIMATERIO_FILHA, capa: '/capas/adolescente.png' },
+      { titulo: 'DIU e Implanon: como escolher o método', src: VIDEO_DIU_IMPLACON, capa: '/capas/diu-X-implanon.webp' },
+      { titulo: 'A sua filha adolescente já escolheu um método contraceptivo?', src: VIDEO_CLIMATERIO_FILHA, capa: '/capas/adolescente.webp' },
     ],
     topicos: [
       { titulo: 'DIU e Implanon', texto: 'Como funcionam, para quem são indicados e o que esperar da colocação.' },
@@ -80,10 +80,10 @@ export const ESPECIALIDADES = [
     foto: CARD_REPRODUCAO, 
     miniatura: MINIATURA_REPRODUCAO,
     videos: [
-      { titulo: 'Fertilidade: sua idade importa mais do que o tratamento?', src: VIDEO_REPRODUCAO_FERTILIDADE, capa: '/capas/infertilidade.png' },
-      { titulo: 'Congelamento de óvulos: quando considerar?', src: VIDEO_REPRODUCAO_CONGELAMENTO, capa: '/capas/congelamento.png' },
-      { titulo: 'Infertilidade: quando a causa está no homem?', src: VIDEO_REPRODUCAO_INFERTILIDADE, capa: '/capas/infertilidade-homem.png' },
-      { titulo: 'O que acontece no processo da estimulação ovariana?', src: VIDEO_REPRODUCAO_ESTIMULACAO, capa: '/capas/estimulacao.png' },
+      { titulo: 'Fertilidade: sua idade importa mais do que o tratamento?', src: VIDEO_REPRODUCAO_FERTILIDADE, capa: '/capas/infertilidade.webp' },
+      { titulo: 'Congelamento de óvulos: quando considerar?', src: VIDEO_REPRODUCAO_CONGELAMENTO, capa: '/capas/congelamento.webp' },
+      { titulo: 'Infertilidade: quando a causa está no homem?', src: VIDEO_REPRODUCAO_INFERTILIDADE, capa: '/capas/infertilidade-homem.webp' },
+      { titulo: 'O que acontece no processo da estimulação ovariana?', src: VIDEO_REPRODUCAO_ESTIMULACAO, capa: '/capas/estimulacao.webp' },
     ],
     topicos: [
       { titulo: 'Fertilidade e idade', texto: 'O que muda com o tempo e por que planejar cedo faz diferença.' },
@@ -105,9 +105,9 @@ export const ESPECIALIDADES = [
     foto: CARD_CLIMATERIO, 
     miniatura: MINIATURA_CLIMATERIO,
     videos: [
-      { titulo: 'Climatério: o que realmente acontece com o corpo', src: VIDEO_REPRODUCAO_CLIMATERIO, capa: '/capas/climaterio.png' },
-      { titulo: 'DIU na menopausa. Quando ele pode ser útil?', src: VIDEO_REPRODUCAO_MENOPAUSA, capa: '/capas/diu-X-menopausa.png' },
-      { titulo: 'Obesidade e menopausa: qual a relação?', src: VIDEO_REPRODUCAO_OBESIDADE, capa: '/capas/obesidade.png' },
+      { titulo: 'Climatério: o que realmente acontece com o corpo', src: VIDEO_REPRODUCAO_CLIMATERIO, capa: '/capas/climaterio.webp' },
+      { titulo: 'DIU na menopausa. Quando ele pode ser útil?', src: VIDEO_REPRODUCAO_MENOPAUSA, capa: '/capas/diu-X-menopausa.webp' },
+      { titulo: 'Obesidade e menopausa: qual a relação?', src: VIDEO_REPRODUCAO_OBESIDADE, capa: '/capas/obesidade.webp' },
     ],
     topicos: [
       { titulo: 'Sintomas do climatério', texto: 'Calorões, sono, humor e libido: o que é esperado e o que merece atenção.' },
@@ -129,7 +129,7 @@ export const ESPECIALIDADES = [
     foto: CARD_INTIMA, // Usando a constante aqui!
     miniatura: MINIATURA_INTIMA,
     videos: [
-      { titulo: 'Laser íntimo e Fraxx: para quem são indicados?', src: VIDEO_INTIMA, capa: '/capas/desconforto.png' },
+      { titulo: 'Laser íntimo e Fraxx: para quem são indicados?', src: VIDEO_INTIMA, capa: '/capas/desconforto.webp' },
     ],
     topicos: [
       { titulo: 'Laser íntimo e Fraxx', texto: 'Tecnologias que podem ajudar em situações selecionadas, após avaliação.' },
@@ -163,9 +163,9 @@ export const ESPECIALIDADES = [
     foto: CARD_CIRURGIA, 
     miniatura: MINIATURA_CIRURGIA, 
     videos: [
-      { titulo: 'Histeroscopia ou laparoscopia: qual a diferença?', src: VIDEO_CIRURGIA_HISTEROSCOPIA, capa: '/capas/histeroscopia-X-laparoscopia.png' },
-      { titulo: 'Descobriu um cisto no ovário? Respira! Talvez você não precise operar', src: VIDEO_CIRURGIA_CISTO, capa: '/capas/cisto-ovario.png' },
-      { titulo: '“Tenho medo da laparoscopia”: o que você precisa saber', src: VIDEO_CIRURGIA_LAPAROSCOPIA, capa: '/capas/laparoscopia.png' },
+      { titulo: 'Histeroscopia ou laparoscopia: qual a diferença?', src: VIDEO_CIRURGIA_HISTEROSCOPIA, capa: '/capas/histeroscopia-X-laparoscopia.webp' },
+      { titulo: 'Descobriu um cisto no ovário? Respira! Talvez você não precise operar', src: VIDEO_CIRURGIA_CISTO, capa: '/capas/cisto-ovario.webp' },
+      { titulo: '“Tenho medo da laparoscopia”: o que você precisa saber', src: VIDEO_CIRURGIA_LAPAROSCOPIA, capa: '/capas/laparoscopia.webp' },
     ],
     topicos: [
       { titulo: 'Histeroscopia × laparoscopia', texto: 'O que cada uma faz, quando é indicada e como é a recuperação.' },
@@ -187,7 +187,7 @@ export const ESPECIALIDADES = [
     foto: MINIATURA_ULTRASSONOGRAFIA, 
     miniatura: CARD_ULTRASSONOGRAFIA, 
     videos: [
-      { titulo: 'Ultrassonografia transvaginal: como é o exame?', src: VIDEO_ULTRASSONOGRAFIA, capa: '/capas/ultrasonografia.png' },
+      { titulo: 'Ultrassonografia transvaginal: como é o exame?', src: VIDEO_ULTRASSONOGRAFIA, capa: '/capas/ultrasonografia.webp' },
     ],
     topicos: [
       { titulo: 'Como é o exame', texto: 'Rápido, feito no consultório e com orientação em cada etapa.' },

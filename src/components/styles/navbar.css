@@ -23,17 +23,17 @@
   box-shadow: 0 12px 30px -26px rgba(74, 32, 44, 0.45);
 }
 
-.nav-inner { height: 100%; display: flex; align-items: center; gap: 28px; }
+.nav .nav-inner { max-width: 1520px; height: 100%; display: flex; align-items: center; gap: 24px; }
 .nav .marca { margin-right: auto; flex: none; }
 
-.nav-links { display: flex; align-items: center; gap: clamp(18px, 2.2vw, 32px); }
+.nav-links { display: flex; align-items: center; gap: clamp(16px, 1.6vw, 30px); min-width: 0; }
 
 .nav-links a:not(.btn) {
   position: relative;
   padding: 6px 0;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--ink);
@@ -53,33 +53,36 @@
   transition: transform 0.45s var(--ease);
 }
 
-.nav-links a:not(.btn):hover { color: var(--wine); }
-.nav-links a:not(.btn):hover::after { transform: scaleX(1); }
-
-.nav-btn { padding: 13px 22px; font-size: 10.5px; }
+.nav-btn { flex: none; padding: 13px 22px; font-size: 10.5px; }
 
 .nav-links .nav-acesso {
   display: inline-flex;
+  flex: none;
   align-items: center;
   gap: 8px;
-  padding: 6px 0;
-  font-family: var(--font-body);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  color: var(--wine);
   padding: 9px 14px;
   border: 1px solid rgba(156, 75, 94, 0.35);
   border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--wine);
   transition: color 0.3s ease, border-color 0.3s ease, background 0.3s ease;
 }
-.nav-links .nav-acesso:hover { border-color: var(--wine); background: rgba(156, 75, 94, 0.06); }
+
 .nav-links .nav-acesso::after { display: none; }
 .nav-links .nav-acesso svg { flex: none; transition: transform 0.4s var(--ease); }
-.nav-links .nav-acesso:hover { color: var(--azul); }
-.nav-links .nav-acesso:hover svg { transform: translateX(2px); }
+.nav-acesso-curto { display: none; }
+
+@media (hover: hover) {
+  .nav-links a:not(.btn):hover { color: var(--wine); }
+  .nav-links a:not(.btn):hover::after { transform: scaleX(1); }
+  .nav-links .nav-acesso:hover { border-color: var(--wine); background: rgba(156, 75, 94, 0.06); color: var(--azul); }
+  .nav-links .nav-acesso:hover svg { transform: translateX(2px); }
+}
 
 .nav-toggle {
   display: none;
@@ -93,7 +96,21 @@
   color: var(--wine);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1559px) and (min-width: 1321px) {
+  .nav-acesso-longo { display: none; }
+  .nav-acesso-curto { display: inline; }
+}
+
+@media (max-width: 1440px) and (min-width: 1321px) {
+  .nav .nav-inner { gap: 18px; }
+  .nav-links { gap: 16px; }
+  .nav-links a:not(.btn),
+  .nav-links .nav-acesso { letter-spacing: 0.09em; }
+  .nav-links .nav-acesso { padding: 8px 12px; }
+  .nav-btn { padding: 12px 18px; letter-spacing: 0.1em; }
+}
+
+@media (max-width: 1320px) {
   .nav-toggle { display: inline-flex; }
 
   .nav-links {
@@ -106,6 +123,7 @@
     align-items: stretch;
     gap: 0;
     padding: 20px var(--gutter) 40px;
+    overflow-y: auto;
     background: var(--bg);
     opacity: 0;
     visibility: hidden;
@@ -123,6 +141,7 @@
     font-weight: 500;
     letter-spacing: 0;
     text-transform: none;
+    white-space: normal;
   }
 
   .nav-links a:not(.btn)::after { display: none; }
@@ -130,21 +149,26 @@
   .nav-links .nav-acesso {
     gap: 12px;
     padding: 18px 0;
+    border: 0;
     border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    background: none;
     font-family: var(--font-display);
     font-size: 30px;
     font-weight: 500;
     letter-spacing: 0;
     text-transform: none;
     text-align: left;
-    border: 0;
-    border-bottom: 1px solid var(--line);
-    border-radius: 0;
-    background: none;
     white-space: normal;
   }
+
   .nav-links .nav-acesso svg { width: 22px; height: 22px; }
   .nav-btn { margin-top: 28px; padding: 18px 24px; font-size: 12px; }
+}
+
+@media (max-width: 560px) {
+  .nav-links a:not(.btn),
+  .nav-links .nav-acesso { padding: 15px 0; font-size: 26px; }
 }
 
 @media (max-width: 480px) {

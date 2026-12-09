@@ -6,7 +6,7 @@ import { EASE, aoRolar } from '../components/animacoes.js';
 import { whatsapp } from '../config.js';
 import './styles/sobre.css';
 
-const fotoSobre = '/fotos/sobre.jpg';
+const fotoSobre = '/fotos/sobre.webp';
 const DOCTORALIA = 'https://www.doctoralia.com.br/perfil/raquel-meirelles-g-c-guimaraes-2#profile-reviews';
 
 const AREAS = ['Ginecologia', 'Reprodução Humana', 'Cirurgia Ginecológica'];

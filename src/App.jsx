@@ -18,7 +18,7 @@ const Especialidade = lazy(() => import('./pages/Especialidades.jsx'));
 
 injectSpeedInsights();
 
-const ALTURA_MENU = 84;
+const ALTURA_MENU = 54;
 
 function ScrollManager() {
   const { pathname, hash, key } = useLocation();
